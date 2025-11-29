@@ -40,6 +40,8 @@ class AlternativeRoutingDNSQueryAnswer:
 
 class AlternativeRoutingTransport(AiohttpTransport):
     DNS_PROVIDERS = [
+        #doh.pub
+        (("doh.pub"), ("doh.pub"), '/dns-query'),
         #dns.google
         (("8.8.4.4", "8.8.8.8"), ("2001:4860:4860::8844", "2001:4860:4860::8888"), '/dns-query'),
         #dns11.quad9.net
